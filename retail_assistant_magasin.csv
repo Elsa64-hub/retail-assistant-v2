@@ -1,0 +1,21 @@
+﻿magasin,id_produit,produit,categorie,prix_unitaire_eur,stock_actuel_unites,seuil_alerte_unites,ventes_7j_unites,ventes_7j_precedentes_unites,en_promotion,quantite_reception_attendue,date_maj_stock,alerte,priorite,action_suggeree,variation_ventes_pct
+Paris République,SKU-001,Lait demi-écrémé 1 L,Produits laitiers,1.2,0,20,84,76,Non,0,2026-12-08 07:30,Rupture,Critique,Vérifier la disponibilité en réserve et déclencher un réapprovisionnement,10.5
+Paris République,SKU-002,Pâtes penne 500 g,Épicerie,1.45,12,25,48,42,Non,0,2026-12-08 07:32,Stock faible,Élevée,Contrôler le stock et planifier un réapprovisionnement,14.3
+Paris République,SKU-003,Huile d'olive 1 L,Épicerie,8.9,37,15,31,20,Oui,0,2026-12-08 07:35,Hausse des ventes,Moyenne,Surveiller le rythme des ventes et vérifier le stock prévisionnel,55.0
+Paris République,SKU-004,Yaourts nature x4,Produits laitiers,2.15,9,18,52,49,Non,0,2026-12-08 07:36,Stock faible,Élevée,Contrôler le stock et planifier un réapprovisionnement,6.1
+Paris République,SKU-005,Café moulu 250 g,Épicerie,4.75,44,12,19,21,Oui,0,2026-12-08 07:38,Aucune alerte,Aucune,Aucune action nécessaire,-9.5
+Paris République,SKU-006,Pommes Golden 1 kg,Fruits et légumes,2.3,16,20,39,34,Non,0,2026-12-08 07:40,Stock faible,Élevée,Contrôler le stock et planifier un réapprovisionnement,14.7
+Paris République,SKU-007,Jus d'orange 1 L,Boissons,2.1,58,18,27,25,Non,0,2026-12-08 07:42,Aucune alerte,Aucune,Aucune action nécessaire,8.0
+Paris République,SKU-008,Beurre doux 250 g,Produits laitiers,2.5,7,15,33,28,Non,0,2026-12-08 07:44,Stock faible,Élevée,Contrôler le stock et planifier un réapprovisionnement,17.9
+Paris République,SKU-009,Biscuits chocolat 300 g,Épicerie,2.8,63,20,22,35,Oui,0,2026-12-08 07:46,Promotion à vérifier,Moyenne,Vérifier la mise en avant et les conditions de la promotion,-37.1
+Paris République,SKU-010,Tomates grappe 500 g,Fruits et légumes,3.1,24,16,41,38,Non,0,2026-12-08 07:48,Aucune alerte,Aucune,Aucune action nécessaire,7.9
+Lyon Part-Dieu,SKU-001,Lait demi-écrémé 1 L,Produits laitiers,1.2,14,20,72,68,Non,0,2026-12-08 07:20,Stock faible,Élevée,Contrôler le stock et planifier un réapprovisionnement,5.9
+Lyon Part-Dieu,SKU-002,Pâtes penne 500 g,Épicerie,1.45,31,25,36,39,Non,0,2026-12-08 07:22,Aucune alerte,Aucune,Aucune action nécessaire,-7.7
+Lyon Part-Dieu,SKU-003,Huile d'olive 1 L,Épicerie,8.9,22,15,28,18,Oui,0,2026-12-08 07:24,Hausse des ventes,Moyenne,Surveiller le rythme des ventes et vérifier le stock prévisionnel,55.6
+Lyon Part-Dieu,SKU-004,Yaourts nature x4,Produits laitiers,2.15,11,18,46,43,Non,0,2026-12-08 07:26,Stock faible,Élevée,Contrôler le stock et planifier un réapprovisionnement,7.0
+Lyon Part-Dieu,SKU-005,Café moulu 250 g,Épicerie,4.75,8,12,25,17,Non,0,2026-12-08 07:28,Stock faible,Élevée,Contrôler le stock et planifier un réapprovisionnement,47.1
+Lyon Part-Dieu,SKU-006,Pommes Golden 1 kg,Fruits et légumes,2.3,29,20,31,33,Non,0,2026-12-08 07:30,Aucune alerte,Aucune,Aucune action nécessaire,-6.1
+Lyon Part-Dieu,SKU-007,Jus d'orange 1 L,Boissons,2.1,17,18,29,24,Oui,0,2026-12-08 07:32,Stock faible,Élevée,Contrôler le stock et planifier un réapprovisionnement,20.8
+Lyon Part-Dieu,SKU-008,Beurre doux 250 g,Produits laitiers,2.5,26,15,24,26,Non,0,2026-12-08 07:34,Aucune alerte,Aucune,Aucune action nécessaire,-7.7
+Lyon Part-Dieu,SKU-009,Biscuits chocolat 300 g,Épicerie,2.8,18,20,38,27,Oui,0,2026-12-08 07:36,Stock faible,Élevée,Contrôler le stock et planifier un réapprovisionnement,40.7
+Lyon Part-Dieu,SKU-010,Tomates grappe 500 g,Fruits et légumes,3.1,33,16,28,30,Non,0,2026-12-08 07:38,Aucune alerte,Aucune,Aucune action nécessaire,-6.7
